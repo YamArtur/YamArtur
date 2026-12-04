@@ -111,10 +111,10 @@ In parallel, I continue contributing to **thermal-neutron detector instrumentati
 ## ☀️ Thought of the day
 
 <!-- THOUGHT_OF_THE_DAY:START -->
-> *“Science is a way of thinking much more than it is a body of knowledge.”*  
-> **— Carl Sagan**  
-> *Broca’s Brain / popular quote in Sagan’s writings (phrasing varies)*  
-> <sub>Auto-updated daily • 2026-12-02</sub>
+> *“A scientist is happy, not in resting on his attainments but in the steady acquisition of fresh knowledge.”*  
+> **— Joseph Priestley**  
+> *Commonly attributed; source uncertain*  
+> <sub>Auto-updated daily • 2026-12-04</sub>
 <!-- THOUGHT_OF_THE_DAY:END -->
 
 ---
